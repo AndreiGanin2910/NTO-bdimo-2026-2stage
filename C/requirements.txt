@@ -1,0 +1,6 @@
+numpy==2.2.6
+pandas==2.2.3
+torch==2.12.0
+huggingface-hub==1.19.0
+structured-data-models==0.2.0
+pyarrow==25.0.1

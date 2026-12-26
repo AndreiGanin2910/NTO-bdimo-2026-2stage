@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+.venv*/
+.ipynb_checkpoints/
+*.csv
+*.tsv
+*.parquet
+*.npz
+*.fly
+*.pt
+*.gguf
+models/
+catboost_info/
+.env
